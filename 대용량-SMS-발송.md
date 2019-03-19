@@ -37,5 +37,16 @@ x-waple-authorization:MS0xMzY1NjY2MTAyDk0LTA2MWE4ZDgyLTZhZmMtNGU5OS05YThkLTgyNmF
 EUC-KR에 포함되지 않은 문자는 발송되지 않습니다. 
 - API 호출환경이 UTF-8인 경우 Apistore는 euc-kr로 변경 후 통신사에 보냅니다.
 - UTF-8은 EUC-KR보다 더 많은 문자를 생성할 수 있으므로, EUC-KR 변환시 실패 할 수 있습니다.
-- 예) 뷃,
 
+
+
+### 에러코드
+API Response 응답중 result_code에 대한 정의 테이블
+
+| **result_code** | **설명** | **해결 방법** |
+| --- | --- | --- |
+|100| 가입되지 않은 사용자 | ID확인 및 API스토어 가입확인|
+|200| 성공 | |
+|300| 사용자 파라미터 에러| [필수 파라미터 확인](https://www.apistore.co.kr/api/apiView.do?service_seq=151&api_group_seq=18&api_info_seq=868) |
+|400| 시스템에러| [관리자 문의](https://www.apistore.co.kr/contact/main.do)|
+|500| 발신번호 사전등록필요 | 별도 링크제공 | 
